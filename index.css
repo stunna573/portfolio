@@ -37,6 +37,9 @@ nav ul img{
     display: flex;
     gap: 0em;
 }
+#menu_icon{
+    display: none;
+}
 .top_intro_section{
     display: flex;
     position: relative;
@@ -162,7 +165,7 @@ font-size:2em;
     /* transform: translate(10px); */
     transform: scale(1.5);
 }
-.project_card{
+/* .project_card{
     animation: projectReveal linear both;
     animation-timeline: view() ;
     animation-range: entry 50% cover 50%;
@@ -189,7 +192,7 @@ font-size:2em;
         rotateY:(0) rotateX(0) translateY(0) scale(1) ; 
         filter: blur(0);
     } 
-}
+} */
 
 .projects_section div h2{
    font-size: 1.5em;
@@ -594,9 +597,28 @@ footer{
 }
 
 @media (max-width: 425px) {
+nav{
+    gap: 29em;
+    margin-left: 1em;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.enquires{
+    display: none;
+}
+#menu_icon{
+    display: flex;
+}
+
+
 #main{
-        width: 30em;
-    }
+    /* width: 30em; */
+    display:none;
+}
 .about_me_section{
     margin-top: 5em;
     margin-left: 4em;
@@ -604,26 +626,75 @@ footer{
    /* background-color: blue; */
    width: 37em;
 }
+.top_intro_section{
+    display: block;
+    position: relative;
+    /* gap: 1em; */
+}
+
+#top_intro_section_h1{
+   margin-top: 3.5em;
+   margin-left:1em ;
+   font-size: 4em;
+   /* width: 10em; */
+}
+#top_intro_section_h2{
+margin-left: 2em;
+font-size:2em;
+
+}
+#top_intro_section_paragraph{
+    margin-left: 4em ;
+    width: 27em;
+}
+
+.bottom_intro_section{
+    position: absolute;
+    bottom: 7em;
+    left: 4.5em;
+}
+
+
+.about_me_section{
+    margin-top:15em;
+    margin-left: 3em;
+   margin-right: 3em;
+}
 
 #about_me_section_h1{
- margin-left: 4em;
+ margin-left: 2.5em;
  
 }
+#about_me_paragraph1{
+    /* justify-content: center; */
+    text-align: justify;
+    width: 29em;
+
+}
+.skills{
+    display: grid;
+    grid-template-columns: repeat(2 ,1fr);
+    gap: 2em;
+    /* margin-left: 3em;
+    margin-right: 3em; */
+}
+
 .projects{
    display: grid;
-   grid-template-columns: repeat(2 ,1fr);
+   grid-template-columns: repeat(1 ,1fr);
+   gap: 2em;
   
 }
 #projects_section_h1{
-    margin-left: 6em;
+    margin-left: 4em;
     font-size: 3em;
     margin-top: 5em;
 }
 
 
 .projects_section img{
-    width: 18.5em;
-    height: 25em; 
+    width: 27em;
+    height: 27em; 
     margin-left: 0em;
     
     
@@ -634,14 +705,14 @@ footer{
 }
 #netflix_clone{
     position: absolute;
-    top: 17.2em;
+    top: 18.5em;
     left: 4em;
     color:cadetblue;
     font-size: 20px;
 }
 #netflix_clone_description{
     position: absolute;
-    top: 25em;
+    top: 28em;
     left: 5.5em;
     color:cadetblue;
     font-size: 15px;
